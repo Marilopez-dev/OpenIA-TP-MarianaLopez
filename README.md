@@ -1,5 +1,7 @@
 # Réplica de OpenAI: Investigación
 
+Github Pages url: https://marilopez-dev.github.io/OpenIA-TP-MarianaLopez/
+
 Trabajo práctico de maquetación en HTML y CSS puro, basado en
 [esta página de OpenAI](https://openai.com/es-419/solutions/use-case/research/).
 Es un ejercicio académico, sin relación con OpenAI. Las imágenes y el logo pertenecen a OpenAI.
